@@ -1,11 +1,12 @@
-require("./xyz.js")
-const obj = require("./sum.js")
+// require("./xyz.js")
+// const obj = require("./sum.js")
+import {calculateSum} from "./sum.js"
 // through require we can import the xyz.js file and execute it in this file
 // 2nd this code will run after xyz.js is executed 
 
 
-obj.calculateSum(5, 10)
-console.log(obj.x)
+calculateSum(5, 10)
+// console.log(obj.x)
 
 
 // console.log(this) // this is used only in browser
