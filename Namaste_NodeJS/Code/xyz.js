@@ -8,3 +8,8 @@
   // module wrap all your code in this function
   // that's why all your code is private to that module
 })();
+
+// this is how module and require come from parent function and this is how node wrap your code in function and make it private to that module
+(function (exports, require, module, __filename, __dirname) {
+  // tumhara code yahan
+})();
