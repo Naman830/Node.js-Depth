@@ -13,3 +13,27 @@
 (function (exports, require, module, __filename, __dirname) {
   // tumhara code yahan
 })();
+
+// ===================================================================================
+// require() 5 steps
+// ===================================================================================
+
+/*
+STEP 1:Resolving the module path 
+* find the local path ./
+* find the json file package.json main property
+* find the index.js file in the folder 
+* ETC, check what type of data is exported from the module and how to use it
+
+STEP 2: Loading the module
+* file content is loaded into memory 
+
+STEP 3: Wrapping the module code
+* wrap code inside iife function and make it private to that module
+
+STEP 4: Evaluating the module code
+* run the code inside the module and execute it
+
+STEP 5: Caching the module
+* store the module in cache so that next time when we require the same module it will not load it again from disk but will return the cached version of the module
+*/
